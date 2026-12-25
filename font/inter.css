@@ -1,0 +1,5 @@
+/* Inter yazı tipi — SIL Open Font License 1.1 (ücretsiz, video/dizi dahil her kullanıma açık). rsms.me/inter */
+@font-face { font-family: "Ozgun"; font-weight: 400; src: url("inter-400-ext.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Ozgun"; font-weight: 400; src: url("inter-400.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "Ozgun"; font-weight: 600 700; src: url("inter-600-ext.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Ozgun"; font-weight: 600 700; src: url("inter-600.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }

@@ -1,0 +1,21 @@
+/* Harita renkleri uygulama.js'in başındaki RENK listesinde. */
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; background: #f2efe9; overflow: hidden; }
+body { display: flex; justify-content: center; user-select: none; -webkit-user-select: none;
+  font-family: "Ozgun", Arial, sans-serif; }
+
+/* Kaydırılan alan: sadece dikey, iOS'ta kaydırınca ivmeli kayar */
+.kaydir { width: 100%; max-width: 430px; height: 100vh; height: 100dvh; overflow-y: auto; overflow-x: hidden;
+  -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y;
+  scrollbar-width: none; background: #f2efe9; }
+.kaydir::-webkit-scrollbar { display: none; }
+#harita svg { display: block; width: 100%; height: auto; }
+
+/* yazılar */
+.yazi { paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
+.sokak { font-size: 8.5px; fill: #6f6f6f; }
+.cadde { font-size: 10px; fill: #4a4a4a; font-weight: 500; }
+.mahalle { font-size: 14px; fill: #7d8592; font-weight: 600; letter-spacing: 3px; }
+.park-ad { font-size: 10px; fill: #3b7d46; font-weight: 600; }
+.deniz-ad { font-size: 13px; fill: #5b8fc4; font-style: italic; letter-spacing: 2px; paint-order: normal; stroke: none; }
+.nokta-ad { font-size: 10px; font-weight: 600; }
